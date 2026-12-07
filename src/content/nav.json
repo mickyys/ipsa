@@ -1,0 +1,208 @@
+[
+  {
+    "label": "Nosotros",
+    "children": [
+      {
+        "label": "Nuestra Historia",
+        "href": "/nosotros/71-nuestra-historia"
+      },
+      {
+        "label": "Misión y visión",
+        "href": "/nosotros/1-mision-y-vision"
+      },
+      {
+        "label": "Organización",
+        "href": "/nosotros/10-organizacion"
+      },
+      {
+        "label": "Infraestructura",
+        "href": "/nosotros/11-infraestructura"
+      },
+      {
+        "label": "PEI",
+        "href": "/nosotros/72-pei"
+      },
+      {
+        "label": "Himno",
+        "href": "/nosotros/73-himno"
+      },
+      {
+        "label": "Calasanz",
+        "href": "/nosotros/74-calasanz"
+      },
+      {
+        "label": "Cuenta Pública 2024",
+        "href": "/nosotros/75-cuenta-publica-2024"
+      }
+    ]
+  },
+  {
+    "label": "Directivos",
+    "children": [
+      {
+        "label": "Equipo Directivo",
+        "href": "/directivos/2-equipo-directivo"
+      },
+      {
+        "label": "Rectoría",
+        "href": "/directivos/12-rectoria"
+      },
+      {
+        "label": "Vicerrectoría",
+        "href": "/directivos/13-vicerrectoria"
+      },
+      {
+        "label": "Inspectoría",
+        "href": "/directivos/76-inspectoria"
+      },
+      {
+        "label": "Coordinación Académica",
+        "href": "/directivos/77-coordinacion-academica"
+      },
+      {
+        "label": "Pastoral y D.A.S.",
+        "href": "/directivos/78-pastoral-y-d-a-s-"
+      },
+      {
+        "label": "Coordinación Extra escolar",
+        "href": "/directivos/79-coordinacion-extra-escolar"
+      },
+      {
+        "label": "Orientación",
+        "href": "/directivos/80-orientacion"
+      }
+    ]
+  },
+  {
+    "label": "Departamentos",
+    "children": [
+      {
+        "label": "Artes/Música",
+        "href": "/departamentos/3-artes-musica"
+      },
+      {
+        "label": "Lengua, Literatura y Filosofía",
+        "href": "/departamentos/81-lengua-literatura-y-filosofia"
+      },
+      {
+        "label": "Matemática",
+        "href": "/departamentos/18-matematica"
+      },
+      {
+        "label": "Ciencias",
+        "href": "/departamentos/19-ciencias"
+      },
+      {
+        "label": "Educación Física",
+        "href": "/departamentos/82-educacion-fisica"
+      },
+      {
+        "label": "Pastoral",
+        "href": "/departamentos/83-pastoral"
+      },
+      {
+        "label": "Informática",
+        "href": "/departamentos/84-informatica"
+      },
+      {
+        "label": "Banda",
+        "href": "/departamentos/85-banda"
+      },
+      {
+        "label": "Orientación",
+        "href": "/departamentos/86-orientacion"
+      },
+      {
+        "label": "Talleres Extracurriculares",
+        "href": "/departamentos/127-talleres-extracurriculares"
+      },
+      {
+        "label": "EQUIPO DE CONVIVENCIA EDUCATIVA",
+        "href": "/departamentos/125-equipo-de-convivencia-educativa"
+      }
+    ]
+  },
+  {
+    "label": "Reglamentos",
+    "children": [
+      {
+        "label": "Reglamento Interno Escolar (RIE)",
+        "href": "/reglamentos/4-reglamento-interno-escolar-rie-"
+      },
+      {
+        "label": "Plan de Gestión Anual",
+        "href": "/reglamentos/16-plan-de-gestion-anual"
+      },
+      {
+        "label": "Plan Integral de Seguridad Escolar (PISE)",
+        "href": "/reglamentos/87-plan-integral-de-seguridad-escolar-pise-"
+      },
+      {
+        "label": "Evaluación, Calificación y Promoción",
+        "href": "/reglamentos/17-evaluacion-calificacion-y-promocion"
+      },
+      {
+        "label": "Admisión",
+        "href": "/reglamentos/88-admision"
+      },
+      {
+        "label": "Plan de Formación Ciudadana",
+        "href": "/reglamentos/90-plan-de-formacion-ciudadana"
+      },
+      {
+        "label": "Anexo Reglamento Interno de Educación Parvularia",
+        "href": "/reglamentos/91-anexo-reglamento-interno-de-educacion-parvularia"
+      },
+      {
+        "label": "Asignación de Becas",
+        "href": "/reglamentos/92-asignacion-de-becas"
+      },
+      {
+        "label": "Gira de Estudios",
+        "href": "/reglamentos/93-gira-de-estudios"
+      },
+      {
+        "label": "Plan de Emergencia y Evacuación",
+        "href": "/reglamentos/94-plan-de-emergencia-y-evacuacion"
+      },
+      {
+        "label": "Protocolo de Acreditación de cambio en la Condición Socioeconómica",
+        "href": "/reglamentos/128-protocolo-de-acreditacion-de-cambio-en-la-condicion-socioeconomica"
+      }
+    ]
+  },
+  {
+    "label": "Centros",
+    "children": [
+      {
+        "label": "Centro de Estudiantes",
+        "href": "/centros/5-centro-de-estudiantes"
+      },
+      {
+        "label": "Centro de Padres",
+        "href": "/centros/14-centro-de-padres"
+      },
+      {
+        "label": "Centro de Personal",
+        "href": "/centros/15-centro-de-personal"
+      }
+    ]
+  },
+  {
+    "label": "Galería",
+    "children": [
+      {
+        "label": "Imágenes",
+        "href": "/galeria-imagen"
+      },
+      {
+        "label": "Videos",
+        "href": "/galeria-video"
+      }
+    ]
+  },
+  {
+    "label": "Contacto",
+    "children": []
+  }
+]

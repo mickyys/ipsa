@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+legacy
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.DS_Store
+webp-mapping.json
